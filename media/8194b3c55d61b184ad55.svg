@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="80" viewBox="0 0 100 80" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<pattern id="filmH" width="2.65" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V3" stroke="#97664e" stroke-width=".9"/></pattern>
+<pattern id="filmL" width="3" height="2.25" patternUnits="userSpaceOnUse"><path d="M0 1H3" stroke="#97664e" stroke-width=".38"/></pattern>
+</defs>
+<path fill="#fffae9" stroke="#c8ad8b" stroke-width=".36" d="M2 2h3a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2h3v3a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2v3h-3a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2h-3v-3a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2Z"/>
+<path fill="#dfc6b6" stroke="#914533" stroke-width=".9" d="M5.5 5.5H94.5V74.5H5.5Z"/>
+<path fill="url(#filmL)" stroke="#914533" stroke-width=".45" d="M7.4 7.4H92.6V72.6H7.4Z"/>
+<path fill="#fcf4dc" d="M8 48Q21 15 48 13.5T92 43V72H8Z" opacity=".52"/>
+<circle cx="49" cy="39.8" r="29.8" fill="#f4e2c9" stroke="#97664e" stroke-width=".4"/>
+<circle cx="49" cy="39.8" r="28.1" fill="url(#filmH)" opacity=".55"/>
+<g stroke="#97664e" stroke-width=".7"><path d="M10 18V10H18M82 10H90V18M10 62V70H18"/><path d="M10 20.3V22M90 20.3V22M10 59.7V58M20.3 10H22M78 10H79.7M20.3 70H22"/></g>
+<g transform="rotate(-6 45 42)" stroke="#333b41">
+ <rect x="20" y="34" width="47" height="27" rx="1.4" fill="#414956" stroke-width="1.25"/>
+ <path d="M22.4 36.5H64.5V58.6H22.4Z" stroke="#fff4d7" stroke-width=".46"/>
+ <path d="M22.4 45H64M37 45V58M53 45V58M25 50H34M40 50H50M25 55H34M40 55H50" stroke="#fff4d7" stroke-width=".8"/>
+ <path d="M20 29H67V36H20Z" fill="#343c43" stroke-width=".8"/>
+ <path d="M26 29.5H33L28 35.5H21ZM40 29.5H47L42 35.5H35ZM54 29.5H61L56 35.5H49ZM66.5 30V35.5H62Z" fill="#fff7df" stroke="none"/>
+ <g transform="rotate(-13 21 29)">
+  <path d="M20 22H67V29H20Z" fill="#343c43" stroke-width=".8"/>
+  <path d="M21 22.4H28L33 28.6H26ZM35 22.4H42L47 28.6H40ZM49 22.4H56L61 28.6H54ZM62 22.4H66.6V27.6Z" fill="#fff7df" stroke="none"/>
+ </g>
+ <path d="M19 25Q20 21 23 24L29 34Q30 36 27 36H19Z" fill="#b6956b"/>
+ <circle cx="22" cy="26" r=".8" fill="#fbf4dd"/><circle cx="22" cy="33" r=".8" fill="#fbf4dd"/>
+ <path d="M62 38L50 60H65Z" fill="#292b34" opacity=".36" stroke="none"/>
+</g>
+<g stroke="#343742">
+ <circle cx="66" cy="47.8" r="14.5" fill="#57565b"/>
+ <circle cx="67.6" cy="47.6" r="14.1" fill="#d8ad71" stroke-width="1.2"/>
+ <circle cx="67.6" cy="47.6" r="12.5" fill="url(#filmH)" stroke-width=".6"/>
+ <g fill="#353641" stroke="#fff1ca" stroke-width=".46"><circle cx="67.6" cy="39.4" r="3.4"/><circle cx="75.4" cy="45" r="3.4"/><circle cx="72.4" cy="54.3" r="3.4"/><circle cx="62.8" cy="54.3" r="3.4"/><circle cx="59.8" cy="45" r="3.4"/></g>
+ <circle cx="67.6" cy="47.6" r="2" fill="#fae8bc"/>
+</g>
+<path fill="#fffae9" stroke="#914533" stroke-width=".65" d="M74 72.6V61A3 3 0 0 0 77 58H92.6V72.6Z"/>
+<path fill="#8e3c32" fill-rule="evenodd" d="M80.9 60.7H82V67H83V67.9H82V69.5L82.8 69.7V70H79.5V69.7L80.4 69.5V67.9H76.4V67ZM80.4 62.4L77.2 67H80.4ZM89.8 60.6Q86.2 60.8 84.8 63.4C83 66.7 84 70.3 87.1 70.3C91.6 70.3 91.1 62.8 86 64.8Q86.4 61.6 90 61ZM85.9 65.5C87.7 64.5 88.55 66 88.55 67.45C88.55 70.75 85.2 70.95 85.9 65.5Z"/>
+</svg>

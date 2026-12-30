@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="80" viewBox="0 0 100 80" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<pattern id="gateH" width="2.65" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V3" stroke="#477465" stroke-width=".9"/></pattern>
+<pattern id="gateL" width="3" height="2.25" patternUnits="userSpaceOnUse"><path d="M0 1H3" stroke="#477465" stroke-width=".38"/></pattern>
+</defs>
+<path fill="#fffae9" stroke="#c8ad8b" stroke-width=".36" d="M2 2h3a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2h3v3a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2v3h-3a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2h-3v-3a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2Z"/>
+<path fill="#b8d0c6" stroke="#914533" stroke-width=".9" d="M5.5 5.5H94.5V74.5H5.5Z"/>
+<path fill="url(#gateL)" stroke="#914533" stroke-width=".45" d="M7.4 7.4H92.6V72.6H7.4Z"/>
+<path fill="#fcf4dc" d="M8 48Q21 15 48 13.5T92 43V72H8Z" opacity=".52"/>
+<circle cx="49" cy="39.8" r="29.8" fill="#efd6a7" stroke="#477465" stroke-width=".4"/>
+<circle cx="49" cy="39.8" r="28.1" fill="url(#gateH)" opacity=".55"/>
+<g stroke="#477465" stroke-width=".7"><path d="M10 18V10H18M82 10H90V18M10 62V70H18"/><path d="M10 20.3V22M90 20.3V22M10 59.7V58M20.3 10H22M78 10H79.7M20.3 70H22"/></g>
+<g stroke="#414f4c" stroke-width="1">
+
+<path d="M11 54L16 47H13L17 41H14L19 32L24 41H21L25 47H22L25 54ZM73 54L77 47L75 46L79 40H76L81 31L86 40H83L87 47H84L89 54Z" fill="#526d5e" stroke-width=".7"/>
+<path d="M13 54H86M17 57H80M28 61H70M43 54L24 67M56 54L71 67M13 63H29" stroke-width=".6"/>
+<path d="M19 55V38L30 35V29L36 26V21H40L43 19H45Q49 13 54 19H57L60 21H63V26L69 29V35L80 38V55Z" fill="#fff9e7" stroke-width="1.4"/>
+<path d="M20 38H31V55H27V47A2.5 2.5 0 0 0 22 47V55H20ZM79 38H68V55H72V47A2.5 2.5 0 0 1 77 47V55H79ZM38 53V41A11.5 11.5 0 0 1 61 41V53Z" fill="#dcc29b" stroke-width=".6"/>
+<path d="M23 55V48A2 2 0 0 1 27 48V55M72 55V48A2 2 0 0 1 76 48V55M40 55V42A9.5 9.5 0 0 1 59 42V55" fill="#566f62"/>
+<path d="M42 54V43Q49 37 58 44V54" fill="#b3c5a1" stroke="none"/>
+<path d="M29 32V29Q35 28 36 25H63Q64 29 70 29V32ZM28 30H71M18 39H30M69 39H81M36 23H63M30 32H69" fill="#ffefd8"/>
+<path d="M42 23V29H57V23ZM33 35H37V51H33ZM62 35H66V51H62ZM30 53H38M61 53H69M19 42H30M69 42H79M37 21H62" stroke-width=".65"/>
+<path d="M44 25H55M44 27H55" stroke="#a6814c" stroke-width=".75"/>
+<path d="M11 26H23M17 23H30M68 19H81M72 21H86" stroke="#fff6dc" stroke-width="1.1"/>
+</g>
+<path fill="#fffae9" stroke="#914533" stroke-width=".65" d="M74 72.6V61A3 3 0 0 0 77 58H92.6V72.6Z"/>
+<path fill="#8e3c32" fill-rule="evenodd" d="M80.9 60.7H82V67H83V67.9H82V69.5L82.8 69.7V70H79.5V69.7L80.4 69.5V67.9H76.4V67ZM80.4 62.4L77.2 67H80.4ZM89.8 60.6Q86.2 60.8 84.8 63.4C83 66.7 84 70.3 87.1 70.3C91.6 70.3 91.1 62.8 86 64.8Q86.4 61.6 90 61ZM85.9 65.5C87.7 64.5 88.55 66 88.55 67.45C88.55 70.75 85.2 70.95 85.9 65.5Z"/>
+</svg>

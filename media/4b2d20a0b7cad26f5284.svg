@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="80" viewBox="0 0 100 80" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<pattern id="ballH" width="2.65" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V3" stroke="#55735f" stroke-width=".9"/></pattern>
+<pattern id="ballL" width="3" height="2.25" patternUnits="userSpaceOnUse"><path d="M0 1H3" stroke="#55735f" stroke-width=".38"/></pattern>
+</defs>
+<path fill="#fffae9" stroke="#c8ad8b" stroke-width=".36" d="M2 2h3a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2a1.5 1.5 0 0 0 3 0h2h3v3a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0 0 3v2v3h-3a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2a1.5 1.5 0 0 0 -3 0h-2h-3v-3a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2a1.5 1.5 0 0 0 0 -3v-2Z"/>
+<path fill="#c4d5bd" stroke="#914533" stroke-width=".9" d="M5.5 5.5H94.5V74.5H5.5Z"/>
+<path fill="url(#ballL)" stroke="#914533" stroke-width=".45" d="M7.4 7.4H92.6V72.6H7.4Z"/>
+<path fill="#fcf4dc" d="M8 48Q21 15 48 13.5T92 43V72H8Z" opacity=".52"/>
+<circle cx="49" cy="39.8" r="29.8" fill="#efe1b5" stroke="#55735f" stroke-width=".4"/>
+<circle cx="49" cy="39.8" r="28.1" fill="url(#ballH)" opacity=".55"/>
+<g stroke="#55735f" stroke-width=".7"><path d="M10 18V10H18M82 10H90V18M10 62V70H18"/><path d="M10 20.3V22M90 20.3V22M10 59.7V58M20.3 10H22M78 10H79.7M20.3 70H22"/></g>
+<path d="M8 61Q19 55 38 56T92 55V57L73 72H8Z" fill="#91a47c"/>
+<path d="M8 61Q19 55 38 56T92 55V57L73 72H8Z" fill="url(#ballH)"/>
+<ellipse cx="48" cy="62.7" rx="20" ry="2.4" fill="#4b715d"/>
+<g fill="#48654e" stroke="#405e4d" stroke-width=".55">
+<path d="M24 61Q21 53 13 50Q19 51 22 54L20 45Q25 51 26 57L31 48L28 61"/>
+<path d="M67 60Q73 46 81 43L75 54L85 49L78 55L84 54L76 58L71 62"/>
+</g>
+<g transform="rotate(13 47 39)" stroke="#243944" stroke-width="1.3">
+ <circle cx="47" cy="39" r="23.6" fill="#fcf5df"/>
+ <path d="M32 56Q64 57 65 24A23.4 23.4 0 0 1 32 56Z" fill="#a9b7ab" stroke="none"/>
+ <path d="M36 60Q68 54 67 28A23.4 23.4 0 0 1 36 60Z" fill="url(#ballH)" stroke="none"/>
+ <path d="M47 29L56.5 35.9L52.9 47.1H41.1L37.5 35.9Z" fill="#263946"/>
+ <path d="M47 29V21.3M56.5 35.9L64.1 33.4M52.9 47.1L58.1 54.3M41.1 47.1L35.9 54.3M37.5 35.9L29.9 33.4"/>
+ <path d="M40 16.7L41 19L47 21.3L53 19L54 16.7Q47 14.1 40 16.7ZM66 25.3L64.7 27.5L64.1 33.4L68 38.4L70.5 38.7Q70.6 32 66 25.3ZM66 52.9L58.1 54.3L54.7 60L55.2 61Q62.3 58.3 66 52.9ZM28 52.9L35.9 54.3L39.3 60L38.8 61Q31.7 58.3 28 52.9ZM28 25.3L29.3 27.5L29.9 33.4L26 38.4L23.5 38.7Q23.4 32 28 25.3Z" fill="#263946"/>
+ <path d="M41 19L29.3 27.5M53 19L64.7 27.5M68 38.4L63.6 53.3M54.7 60H39.3M30.4 53.3L26 38.4" stroke-width=".86"/>
+</g>
+<path d="M14 64L19 63M22 66L33 65M58 68L67 67M63 65L70 64M29 69L42 68" stroke="#f7e9bc" stroke-width=".75"/>
+<path fill="#fffae9" stroke="#914533" stroke-width=".65" d="M74 72.6V61A3 3 0 0 0 77 58H92.6V72.6Z"/>
+<path fill="#8e3c32" fill-rule="evenodd" d="M80.9 60.7H82V67H83V67.9H82V69.5L82.8 69.7V70H79.5V69.7L80.4 69.5V67.9H76.4V67ZM80.4 62.4L77.2 67H80.4ZM89.8 60.6Q86.2 60.8 84.8 63.4C83 66.7 84 70.3 87.1 70.3C91.6 70.3 91.1 62.8 86 64.8Q86.4 61.6 90 61ZM85.9 65.5C87.7 64.5 88.55 66 88.55 67.45C88.55 70.75 85.2 70.95 85.9 65.5Z"/>
+</svg>
